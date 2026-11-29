@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Photo Fixer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>📸 Form Photo Fixer</h1>
+        <p>Resize, Crop and Compress Your Photos Easily</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+
+            <h2>Upload Your Photo</h2>
+
+            <input type="file" id="photoInput" accept="image/*">
+
+            <div class="preview">
+                <img id="photoPreview" alt="Photo Preview">
+            </div>
+
+            <h2>Upload Your Signature</h2>
+
+            <input type="file" id="signatureInput" accept="image/*">
+
+            <div class="preview">
+                <img id="signaturePreview" alt="Signature Preview">
+            </div>
+
+        </section>
+
+        <section class="card">
+
+            <h2>Photo Settings</h2>
+
+            <label>Select Form Preset:</label>
+
+            <select id="preset">
+                <option value="exam">Exam Form - 3.5 × 4.5 cm</option>
+                <option value="passport">Passport - 3.5 × 4.5 cm</option>
+                <option value="square">Square Photo - 2 × 2 inch</option>
+                <option value="custom">Custom Size</option>
+            </select>
+
+            <div id="customSettings">
+                <label>Width (px)</label>
+                <input type="number" id="customWidth" value="413">
+
+                <label>Height (px)</label>
+                <input type="number" id="customHeight" value="531">
+
+                <label>Maximum Size (KB)</label>
+                <input type="number" id="customKB" value="50">
+            </div>
+
+            <button id="processBtn">Fix My Photo</button>
+
+            <p id="status"></p>
+
+            <canvas id="canvas"></canvas>
+
+            <button id="downloadPhoto">Download Photo</button>
+
+            <button id="downloadSignature">Download Signature</button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Created by Shalini S | Form Photo Fixer</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
